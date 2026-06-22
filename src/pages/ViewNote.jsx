@@ -6,7 +6,7 @@ const {viewNote,setviewNote, selectedNote,setselectedNote}=useContext(appContext
     return (
         <>
             <div className="fixed inset-0 bg-black/60 backdrop-blur-md flex items-center justify-center z-50">
-                <div className="flex flex-col justify-between  gap-4 bg-black backdrop-blur-sm border border-white/10 rounded-xl p-5 hover:border-white/30 transition-all duration-300 h-[220px] w-[500px]">
+                <div className="flex flex-col justify-between  gap-4 bg-black backdrop-blur-sm border border-white/10 rounded-xl p-5 hover:border-white/30 transition-all duration-300 min-h-[220px] max-h-[80vh] w-[500px] overflow-y-auto">
 
                     {/* Header */}
                     <div className="flex justify-between items-center ">

@@ -4,7 +4,7 @@ export const appContext=createContext();
 
 const AppContext = ({ children }) => {
   // note state 
-    const [NoteData,setNoteData]=useState([]);
+    const [NoteData,setNoteData]=useState(JSON.parse(localStorage.getItem("NoteData")) || []);
     const [viewNote,setviewNote]=useState(false);
     const [selectedNote,setselectedNote]=useState(null);
     const [isNoteEditClick,setisNoteEditClick]=useState(false);

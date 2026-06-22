@@ -9,7 +9,7 @@ import ViewNote from "./ViewNote";
 const Note = () => {
   const { NoteData,viewNote,isNoteEditClick,} = useContext(appContext);
   const [isformOpen, setisformOpen] = useState(false);
-  let Notefromdb=JSON.parse(localStorage.getItem("NoteData"))||[];
+  
 
   return (
     <>
@@ -34,8 +34,8 @@ const Note = () => {
 
           {/* tab component */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {Notefromdb.length > 0 ? (
-              Notefromdb.map((val) => <Card key={val.id} item={val} />)
+            {NoteData.length > 0 ? (
+              NoteData.map((val) => <Card key={val.id} item={val} />)
             ) : (
               <p className="text-gray-500 col-span-full text-center py-20">
                 No notes yet. Create your first one!
