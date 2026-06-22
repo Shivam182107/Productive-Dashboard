@@ -26,7 +26,7 @@ const Card = ({ item }) => {
       </div>
 
       {/* Content */}
-      <p className="text-gray-400 text-sm leading-relaxed line-clamp-3 flex-1">
+      <p className="text-gray-400 text-sm leading-6 line-clamp-3 flex-1">
         {item.Description}
       </p>
 

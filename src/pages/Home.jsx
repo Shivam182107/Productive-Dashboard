@@ -76,7 +76,7 @@ const Home = () => {
                   handleActiveDashBoardContent("calculator");
                   setisleftbarOpen(false);
                 }}
-                className={`w-full px-4 py-3 font-medium text-gray-300 hover:text-white hover:bg-white/10 ${ActiveDashBoardContent === "calculatorf" ? "text-white bg-white/10" : ""} rounded-md transition-colors duration-200 cursor-pointer flex items-center justify-center md:justify-start`}
+                className={`w-full px-4 py-3 font-medium text-gray-300 hover:text-white hover:bg-white/10 ${ActiveDashBoardContent === "calculator" ? "text-white bg-white/10" : ""} rounded-md transition-colors duration-200 cursor-pointer flex items-center justify-center md:justify-start`}
               >
                 <span className="text-sm md:text-base">Calculator</span>
               </div>
